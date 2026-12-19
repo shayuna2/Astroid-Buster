@@ -2,7 +2,7 @@ Buster is an exciting arcade-style game where players take control of a spaceshi
 
 Test your reflexes, improve your accuracy, and see how long you can survive in the asteroid field!
 
-🎮 Features
+ Features
 
 Spaceship Control: Navigate your spaceship through space.
 
@@ -14,7 +14,7 @@ Survival Gameplay: Avoid collisions and stay alive.
 
 Arcade Experience: Enjoy a space-themed action game.
 
-🕹️ How to Play
+ How to Play
 
 Start the game.
 
@@ -28,10 +28,10 @@ Destroy as many asteroids as possible.
 
 Try to achieve your highest score!
 
-🛠️ Technologies Used
+Technologies Used
 Game Maker 
 
-⚙️ Installation and Setup
+ Installation and Setup
 Install the required dependencies (if applicable).
 
 Run the application using the appropriate command for your development environment.
